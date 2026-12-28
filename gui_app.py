@@ -1,3 +1,4 @@
+import math
 import re
 import tkinter as tk
 from tkinter import ttk, messagebox, scrolledtext
@@ -45,7 +46,7 @@ class WWMApp:
 
         self.lbl_stats = tk.Label(
             frame_acc,
-            text="Kho: 0 | Dùng được: 0 | Chưa thử: 0 | Lỗi/chưa rõ hạn: 0",
+            text="Tổng: 0 | Có acc thành công: 0 | Chưa thử: 0",
             fg="#333",
             font=("Arial", 9),
             wraplength=460,
@@ -112,19 +113,30 @@ class WWMApp:
         ).pack(fill=tk.X, pady=(2, 0))
 
         # --- PHẦN 4: DANH SÁCH CODE CHỜ CHẠY CHO ACC HIỆN TẠI ---
-        frame_run = tk.LabelFrame(self.root, text="4. Code CHƯA THỬ / chưa xác nhận cho Acc đang chọn", padx=10, pady=6)
-        frame_run.pack(fill=tk.X, padx=12, pady=5)
+        self.frame_run = tk.LabelFrame(
+            self.root,
+            text="4. Code chờ nhập cho account đang chọn",
+            padx=10,
+            pady=6,
+        )
+        self.frame_run.pack(fill=tk.X, padx=12, pady=5)
 
-        opt_row = tk.Frame(frame_run)
+        opt_row = tk.Frame(self.frame_run)
         opt_row.pack(fill=tk.X, pady=(0, 4))
         tk.Label(opt_row, text="Chờ phản hồi (giây):", font=("Arial", 9, "bold")).pack(side=tk.LEFT)
         self.entry_delay = tk.Entry(opt_row, width=5, font=("Arial", 10))
         self.entry_delay.pack(side=tk.LEFT, padx=6)
 
-        self.txt_pending = tk.Text(frame_run, height=6, font=("Consolas", 10), bg="#fffef0")
+        self.txt_pending = tk.Text(self.frame_run, height=6, font=("Consolas", 10), bg="#fffef0")
         self.txt_pending.pack(fill=tk.X)
 
-        self.lbl_status = tk.Label(self.root, text="Sẵn sàng. Nhấn ESC bất cứ lúc nào để dừng.", fg="blue", font=("Arial", 9, "bold"))
+        self.lbl_status = tk.Label(
+            self.root,
+            text="Sẵn sàng. Nhấn ESC bất cứ lúc nào để dừng.",
+            fg="blue",
+            font=("Arial", 9, "bold"),
+            wraplength=460,
+        )
         self.lbl_status.pack(pady=3)
 
         self.btn_start = tk.Button(self.root, text="▶ BẮT ĐẦU NHẬP CHO ACC NÀY", command=self.start_auto, bg="#28a745", fg="white", font=("Arial", 11, "bold"), height=2)
@@ -157,6 +169,7 @@ class WWMApp:
 
     def refresh_pending_list(self):
         acc = self.acc_var.get()
+        self.frame_run.config(text=f"4. Code chờ nhập cho {acc}")
         pool = self.dm.data["code_pool"]
         total = len(pool)
         valid = sum(1 for info in pool.values() if info.get("status") == "valid")
@@ -168,8 +181,15 @@ class WWMApp:
         failed_unverified = sum(
             1
             for info in pool.values()
-            if info.get("status") == "new"
-            and any(result == "failed" for result in info.get("account_results", {}).values())
+            if any(result == "failed" for result in info.get("account_results", {}).values())
+        )
+        uncertain = sum(
+            1
+            for info in pool.values()
+            if any(
+                result == "uncertain"
+                for result in info.get("account_results", {}).values()
+            )
         )
         dead = sum(1 for info in pool.values() if info.get("status") == "dead")
         used = len(self.dm.data["accounts"].get(acc, {}).get("used_codes", []))
@@ -177,9 +197,10 @@ class WWMApp:
 
         self.lbl_stats.config(
             text=(
-                f"📦 Tổng: {total}  |  ✅ Dùng được: {valid}  |  🆕 Chưa thử: {never_tried}\n"
-                f"⚠️ Lỗi/chưa rõ hạn: {failed_unverified}  |  ⛔ Hết hạn: {dead}  |  "
-                f"👤 Acc đã thử: {used}  |  ⏳ Chờ: {len(pending)}"
+                f"📦 Tổng: {total}  |  ✅ Có acc thành công: {valid}  |  🆕 Chưa thử: {never_tried}\n"
+                f"⚠️ Thất bại: {failed_unverified}  |  ❔ Chưa xác nhận: {uncertain}  |  "
+                f"⛔ Hết hạn: {dead}\n"
+                f"👤 Acc đã thử: {used}  |  ⏳ Chờ nhập: {len(pending)}"
             )
         )
         self.txt_pending.delete("1.0", tk.END)
@@ -362,6 +383,7 @@ class WWMApp:
                 "Tất cả",
                 "Chưa thử",
                 "Thử thất bại (chưa rõ hạn)",
+                "Chưa xác nhận kết quả",
                 "Đã nhập thành công",
                 "Đã đánh dấu hết hạn",
             ),
@@ -430,7 +452,7 @@ class WWMApp:
         )
         table.heading(
             "attempted_at",
-            text="Ngày giờ nhập",
+            text="Lần thử gần nhất",
             command=lambda: sort_by("attempted_at"),
         )
         table.column("code", width=110, stretch=False)
@@ -470,12 +492,15 @@ class WWMApp:
                     continue
                 if selected_source != "Tất cả" and selected_source not in info.get("sources", []):
                     continue
-                if selected_account != "Tất cả" and selected_account not in account_results:
+                if selected_account != "Tất cả" and (
+                    selected_account not in account_results
+                    and selected_account not in account_attempted_at
+                ):
                     continue
 
                 if selected_account == "Tất cả":
                     results = ", ".join(
-                        f"{account}: {'thành công' if result == 'success' else 'thất bại'}"
+                        f"{account}: {self._account_result_label(result)}"
                         for account, result in account_results.items()
                     ) or "Chưa thử"
                     attempted_at = ", ".join(
@@ -483,12 +508,18 @@ class WWMApp:
                         for account, timestamp in account_attempted_at.items()
                     ) or "Chưa lưu"
                 else:
-                    result = account_results[selected_account]
-                    results = "Thành công" if result == "success" else "Thất bại"
+                    result = account_results.get(selected_account)
+                    results = (
+                        self._account_result_label(result)
+                        if result
+                        else "Chưa thử"
+                    )
                     timestamp = account_attempted_at.get(selected_account)
                     attempted_at = timestamp.replace("T", " ") if timestamp else "Chưa lưu"
 
-                if query and query not in " ".join((code, status, sources, results)).casefold():
+                if query and query not in " ".join(
+                    (code, status, sources, results, attempted_at)
+                ).casefold():
                     continue
 
                 filtered_rows.append((code, info, status, sources, results, attempted_at))
@@ -505,8 +536,9 @@ class WWMApp:
                 status_order = {
                     "Chưa thử": 0,
                     "Thử thất bại (chưa rõ hạn)": 1,
-                    "Đã nhập thành công": 2,
-                    "Đã đánh dấu hết hạn": 3,
+                    "Chưa xác nhận kết quả": 2,
+                    "Đã nhập thành công": 3,
+                    "Đã đánh dấu hết hạn": 4,
                 }
                 filtered_rows.sort(
                     key=lambda row: status_order.get(row[2], 99),
@@ -548,7 +580,7 @@ class WWMApp:
             ("status", "Trạng thái"),
             ("sources", "Nguồn"),
             ("results", "Kết quả"),
-            ("attempted_at", "Ngày giờ nhập"),
+            ("attempted_at", "Lần thử gần nhất"),
         ):
             table.heading(column, text=title, command=lambda col=column: sort_by(col))
 
@@ -579,13 +611,35 @@ class WWMApp:
         ).pack(side=tk.RIGHT, padx=(5, 0))
         tk.Button(
             button_row,
-            text="Đưa về mục 4",
+            text="Đánh dấu thất bại",
+            command=lambda: self._set_selected_account_result(
+                table, account_var, "failed", render_rows
+            ),
+        ).pack(side=tk.RIGHT, padx=(5, 0))
+        tk.Button(
+            button_row,
+            text="Đánh dấu thành công",
+            command=lambda: self._set_selected_account_result(
+                table, account_var, "success", render_rows
+            ),
+        ).pack(side=tk.RIGHT, padx=(5, 0))
+        tk.Button(
+            button_row,
+            text="Cho nhập lại cho account",
             command=lambda: self._return_selected_codes_to_pending(
                 table, account_var, render_rows
             ),
         ).pack(side=tk.RIGHT)
         window.lift()
         window.focus_force()
+
+    @staticmethod
+    def _account_result_label(result):
+        return {
+            "success": "Thành công",
+            "failed": "Thất bại",
+            "uncertain": "Chưa xác nhận",
+        }.get(result, "Không rõ")
 
     def _copy_selected_codes(self, table, window):
         selection = table.selection()
@@ -611,7 +665,8 @@ class WWMApp:
             return
         if not messagebox.askyesno(
             "Đưa code về mục 4",
-            f"Đưa {len(selection)} code về danh sách chờ của {account_name}?",
+            f"Đưa {len(selection)} code về danh sách chờ của {account_name}?\n"
+            "Kết quả hiện tại sẽ được xóa; thời điểm thử gần nhất vẫn được giữ.",
         ):
             return
         try:
@@ -629,6 +684,40 @@ class WWMApp:
             f"Đã đưa {count} code vào danh sách chờ của {account_name}.",
         )
 
+    def _set_selected_account_result(self, table, account_var, result, refresh_table):
+        selection = table.selection()
+        if not selection:
+            messagebox.showwarning("Chưa chọn code", "Hãy chọn một hoặc nhiều code trong bảng.")
+            return
+        account_name = account_var.get()
+        if account_name == "Tất cả":
+            messagebox.showwarning(
+                "Chọn tài khoản",
+                "Hãy chọn một tài khoản cụ thể để sửa kết quả.",
+            )
+            return
+        result_label = self._account_result_label(result).casefold()
+        if not messagebox.askyesno(
+            "Sửa kết quả thử",
+            f"Đánh dấu {len(selection)} code là “{result_label}” cho {account_name}?",
+        ):
+            return
+        try:
+            count = self.dm.set_account_code_results(
+                account_name,
+                selection,
+                result,
+            )
+        except (KeyError, ValueError) as exc:
+            messagebox.showerror("Không thể sửa kết quả", str(exc))
+            return
+        refresh_table()
+        self.refresh_pending_list()
+        messagebox.showinfo(
+            "Đã cập nhật kết quả",
+            f"Đã cập nhật {count} code cho {account_name}.",
+        )
+
     @staticmethod
     def _code_status_label(info, account_name=None):
         status = info.get("status", "new")
@@ -641,8 +730,13 @@ class WWMApp:
                 return "Đã nhập thành công"
             if result == "failed":
                 return "Thử thất bại (chưa rõ hạn)"
+            if result == "uncertain":
+                return "Chưa xác nhận kết quả"
+            return "Chưa thử"
         elif status == "valid":
             return "Đã nhập thành công"
+        if any(result == "uncertain" for result in results.values()):
+            return "Chưa xác nhận kết quả"
         if any(result == "failed" for result in results.values()):
             return "Thử thất bại (chưa rõ hạn)"
         return "Chưa thử"
@@ -740,6 +834,7 @@ class WWMApp:
     def _on_run_finished(self, msg):
         self.lbl_status.config(text=msg)
         self.btn_start.config(state=tk.NORMAL, text="▶ BẮT ĐẦU NHẬP CHO ACC NÀY")
+        self._append_log(msg)
         self.refresh_pending_list()
 
     def _run_batch(self, acc_name, codes, wait_time):
@@ -763,8 +858,18 @@ class WWMApp:
 
     def start_auto(self):
         coords = self.dm.get_coords()
-        if not (coords["open_btn"] and coords["input_box"] and coords["confirm_btn"]):
-            messagebox.showwarning("Thiếu tọa độ", "Vui lòng lấy đủ 3 tọa độ F7, F8, F9 trước!")
+        if not all(
+            (
+                coords["open_btn"],
+                coords["input_box"],
+                coords["confirm_btn"],
+                coords.get("modal_color"),
+            )
+        ):
+            messagebox.showwarning(
+                "Thiếu thông tin nhận diện",
+                "Vui lòng lấy lại đủ tọa độ F7/F8/F9; F8 cần lưu cả màu cửa sổ nhập.",
+            )
             return
 
         raw_pending = self.txt_pending.get("1.0", tk.END).strip()
@@ -775,9 +880,19 @@ class WWMApp:
         codes = [line.strip() for line in raw_pending.splitlines() if line.strip()]
         try:
             wait_time = float(self.entry_delay.get())
-            self.dm.save_delay(wait_time)
+            if not math.isfinite(wait_time) or wait_time <= 0:
+                raise ValueError
         except ValueError:
-            wait_time = 2.5
+            messagebox.showwarning(
+                "Thời gian chờ không hợp lệ",
+                "Hãy nhập số giây lớn hơn 0.",
+            )
+            return
+        try:
+            self.dm.save_delay(wait_time)
+        except OSError as exc:
+            messagebox.showerror("Không thể lưu dữ liệu", str(exc))
+            return
 
         acc_name = self.acc_var.get()
         self.log_area.config(state=tk.NORMAL)

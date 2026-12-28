@@ -1,6 +1,7 @@
 import copy
 import json
 import os
+import shutil
 from datetime import datetime
 from urllib.parse import urlparse
 
@@ -30,6 +31,7 @@ DEFAULT_DATA = {
 
 class DataManager:
     def __init__(self):
+        self._backup_created = False
         self.data = self.load_data()
 
     def load_data(self):
@@ -186,8 +188,19 @@ class DataManager:
     def save_data(self, data=None):
         if data is not None:
             self.data = data
+        if os.path.exists(DB_FILE) and not self._backup_created:
+            self._create_backup()
         with open(DB_FILE, "w", encoding="utf-8") as file:
             json.dump(self.data, file, ensure_ascii=False, indent=4)
+
+    def _create_backup(self):
+        backup_dir = os.path.join(os.path.dirname(DB_FILE), "backups")
+        os.makedirs(backup_dir, exist_ok=True)
+        timestamp = datetime.now().astimezone().strftime("%Y%m%d_%H%M%S_%f")
+        database_name = os.path.splitext(os.path.basename(DB_FILE))[0]
+        backup_path = os.path.join(backup_dir, f"{database_name}_{timestamp}.json")
+        shutil.copy2(DB_FILE, backup_path)
+        self._backup_created = True
 
     @staticmethod
     def validate_url(url):
@@ -334,7 +347,11 @@ class DataManager:
         self.data["code_pool"][clean_code]["status"] = status
         self.save_data()
 
-    def update_code_result(self, account_name, code, is_success):
+    def update_code_result(self, account_name, code, result):
+        if result not in {"success", "failed", "uncertain"}:
+            raise ValueError(f"Kết quả nhập code không hợp lệ: {result}")
+        if account_name not in self.data["accounts"]:
+            raise ValueError(f"Tài khoản không tồn tại: {account_name}")
         clean_code = code.strip().upper()
         if not clean_code:
             return
@@ -347,27 +364,62 @@ class DataManager:
                 "account_attempted_at": {},
             },
         )
-        if account_name in self.data["accounts"]:
-            used_codes = self.data["accounts"][account_name]["used_codes"]
-            if clean_code not in used_codes:
-                used_codes.append(clean_code)
-            info.setdefault("account_results", {})[account_name] = (
-                "success" if is_success else "failed"
-            )
-            info.setdefault("account_attempted_at", {})[account_name] = (
-                datetime.now().astimezone().isoformat(timespec="seconds")
-            )
+        used_codes = self.data["accounts"][account_name]["used_codes"]
+        if clean_code not in used_codes:
+            used_codes.append(clean_code)
+        info.setdefault("account_results", {})[account_name] = result
+        info.setdefault("account_attempted_at", {})[account_name] = (
+            datetime.now().astimezone().isoformat(timespec="seconds")
+        )
 
-        if is_success:
+        if result == "success":
             info["status"] = "valid"
-        elif info.get("status") != "valid":
-            info["status"] = "new"
+        elif info.get("status") != "dead":
+            info["status"] = (
+                "valid"
+                if any(
+                    account_result == "success"
+                    for account_result in info["account_results"].values()
+                )
+                else "new"
+            )
 
         self.data["all_codes"] = list(self.data["code_pool"])
         self.save_data()
 
+    def set_account_code_results(self, account_name, codes, result):
+        if account_name not in self.data["accounts"]:
+            raise ValueError(f"Tài khoản không tồn tại: {account_name}")
+        if result not in {"success", "failed", "uncertain"}:
+            raise ValueError(f"Kết quả nhập code không hợp lệ: {result}")
+
+        clean_codes = list(dict.fromkeys(code.strip().upper() for code in codes))
+        missing_codes = [
+            code for code in clean_codes if code not in self.data["code_pool"]
+        ]
+        if missing_codes:
+            raise KeyError(f"Không tìm thấy code trong kho: {missing_codes[0]}")
+
+        used_codes = self.data["accounts"][account_name]["used_codes"]
+        for clean_code in clean_codes:
+            info = self.data["code_pool"][clean_code]
+            info.setdefault("account_results", {})[account_name] = result
+            if clean_code not in used_codes:
+                used_codes.append(clean_code)
+
+            if result == "success":
+                info["status"] = "valid"
+            elif info.get("status") == "valid" and not any(
+                account_result == "success"
+                for account_result in info["account_results"].values()
+            ):
+                info["status"] = "new"
+
+        self.save_data()
+        return len(clean_codes)
+
     def mark_code_processed(self, account_name, code):
-        self.update_code_result(account_name, code, is_success=False)
+        self.update_code_result(account_name, code, "failed")
 
     def return_codes_to_pending(self, account_name, codes):
         if account_name not in self.data["accounts"]:
@@ -386,7 +438,6 @@ class DataManager:
         for code in clean_codes:
             info = self.data["code_pool"][code]
             info.setdefault("account_results", {}).pop(account_name, None)
-            info.setdefault("account_attempted_at", {}).pop(account_name, None)
             has_success = any(
                 result == "success"
                 for result in info["account_results"].values()
