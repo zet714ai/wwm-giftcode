@@ -1,6 +1,7 @@
 import copy
 import json
 import os
+from datetime import datetime
 from urllib.parse import urlparse
 
 
@@ -110,6 +111,7 @@ class DataManager:
                         status = "new"
                     sources = info.get("sources", [])
                     results = info.get("account_results", {})
+                    attempted_at = info.get("account_attempted_at", {})
                     pool[clean_code] = {
                         "status": status,
                         "sources": list(
@@ -122,12 +124,22 @@ class DataManager:
                         if isinstance(sources, list)
                         else [],
                         "account_results": results if isinstance(results, dict) else {},
+                        "account_attempted_at": {
+                            account: timestamp
+                            for account, timestamp in attempted_at.items()
+                            if isinstance(account, str)
+                            and isinstance(timestamp, str)
+                            and timestamp
+                        }
+                        if isinstance(attempted_at, dict)
+                        else {},
                     }
                 else:
                     pool[clean_code] = {
                         "status": "new",
                         "sources": [],
                         "account_results": {},
+                        "account_attempted_at": {},
                     }
 
         legacy_codes = loaded.get("all_codes", [])
@@ -137,7 +149,12 @@ class DataManager:
                     clean_code = code.strip().upper()
                     info = pool.setdefault(
                         clean_code,
-                        {"status": "new", "sources": [], "account_results": {}},
+                        {
+                            "status": "new",
+                            "sources": [],
+                            "account_results": {},
+                            "account_attempted_at": {},
+                        },
                     )
                     if "Kho cũ" not in info["sources"]:
                         info["sources"].append("Kho cũ")
@@ -155,7 +172,12 @@ class DataManager:
                         clean_code = code.strip().upper()
                         info = pool.setdefault(
                             clean_code,
-                            {"status": "new", "sources": [], "account_results": {}},
+                            {
+                                "status": "new",
+                                "sources": [],
+                                "account_results": {},
+                                "account_attempted_at": {},
+                            },
                         )
                         if "Lịch sử cũ" not in info["sources"]:
                             info["sources"].append("Lịch sử cũ")
@@ -222,6 +244,7 @@ class DataManager:
         self.data["last_account"] = next(iter(self.data["accounts"]))
         for info in self.data["code_pool"].values():
             info.get("account_results", {}).pop(name, None)
+            info.get("account_attempted_at", {}).pop(name, None)
             if info.get("status") == "valid" and not any(
                 result == "success"
                 for result in info.get("account_results", {}).values()
@@ -249,6 +272,7 @@ class DataManager:
                     "status": "new",
                     "sources": [source],
                     "account_results": {},
+                    "account_attempted_at": {},
                 }
                 added_count += 1
             else:
@@ -276,6 +300,7 @@ class DataManager:
                     "status": "new",
                     "sources": source_list,
                     "account_results": {},
+                    "account_attempted_at": {},
                 }
                 new_count += 1
             else:
@@ -315,7 +340,12 @@ class DataManager:
             return
         info = self.data["code_pool"].setdefault(
             clean_code,
-            {"status": "new", "sources": ["Nhập tay"], "account_results": {}},
+            {
+                "status": "new",
+                "sources": ["Nhập tay"],
+                "account_results": {},
+                "account_attempted_at": {},
+            },
         )
         if account_name in self.data["accounts"]:
             used_codes = self.data["accounts"][account_name]["used_codes"]
@@ -323,6 +353,9 @@ class DataManager:
                 used_codes.append(clean_code)
             info.setdefault("account_results", {})[account_name] = (
                 "success" if is_success else "failed"
+            )
+            info.setdefault("account_attempted_at", {})[account_name] = (
+                datetime.now().astimezone().isoformat(timespec="seconds")
             )
 
         if is_success:
@@ -336,6 +369,36 @@ class DataManager:
     def mark_code_processed(self, account_name, code):
         self.update_code_result(account_name, code, is_success=False)
 
+    def return_codes_to_pending(self, account_name, codes):
+        if account_name not in self.data["accounts"]:
+            raise ValueError(f"Tài khoản không tồn tại: {account_name}")
+
+        clean_codes = list(dict.fromkeys(code.strip().upper() for code in codes))
+        missing_codes = [code for code in clean_codes if code not in self.data["code_pool"]]
+        if missing_codes:
+            raise KeyError(f"Không tìm thấy code trong kho: {missing_codes[0]}")
+
+        code_set = set(clean_codes)
+        account = self.data["accounts"][account_name]
+        account["used_codes"] = [
+            code for code in account["used_codes"] if code not in code_set
+        ]
+        for code in clean_codes:
+            info = self.data["code_pool"][code]
+            info.setdefault("account_results", {}).pop(account_name, None)
+            info.setdefault("account_attempted_at", {}).pop(account_name, None)
+            has_success = any(
+                result == "success"
+                for result in info["account_results"].values()
+            )
+            if has_success:
+                info["status"] = "valid"
+            elif info.get("status") in {"dead", "valid"}:
+                info["status"] = "new"
+
+        self.save_data()
+        return len(clean_codes)
+
     def reset_account_history(self, account_name):
         if account_name not in self.data["accounts"]:
             return
@@ -343,6 +406,7 @@ class DataManager:
         for info in self.data["code_pool"].values():
             results = info.setdefault("account_results", {})
             results.pop(account_name, None)
+            info.setdefault("account_attempted_at", {}).pop(account_name, None)
             if info.get("status") == "valid" and not any(
                 result == "success" for result in results.values()
             ):

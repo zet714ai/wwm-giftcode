@@ -339,7 +339,7 @@ class WWMApp:
     def open_pool_viewer(self):
         window = tk.Toplevel(self.root)
         window.title("Kho code, nguồn và kết quả thử")
-        window.geometry("820x460")
+        window.geometry("1020x480")
         window.transient(self.root)
         window.attributes("-topmost", True)
 
@@ -400,7 +400,7 @@ class WWMApp:
 
         table_frame = tk.Frame(window)
         table_frame.pack(fill=tk.BOTH, expand=True, padx=10, pady=4)
-        columns = ("code", "status", "sources", "results")
+        columns = ("code", "status", "sources", "results", "attempted_at")
         table = ttk.Treeview(
             table_frame,
             columns=columns,
@@ -425,13 +425,19 @@ class WWMApp:
         table.heading("sources", text="Nguồn", command=lambda: sort_by("sources"))
         table.heading(
             "results",
-            text="Kết quả theo tài khoản",
+            text="Kết quả",
             command=lambda: sort_by("results"),
+        )
+        table.heading(
+            "attempted_at",
+            text="Ngày giờ nhập",
+            command=lambda: sort_by("attempted_at"),
         )
         table.column("code", width=110, stretch=False)
         table.column("status", width=155, stretch=False)
-        table.column("sources", width=210, stretch=True)
-        table.column("results", width=285, stretch=True)
+        table.column("sources", width=200, stretch=True)
+        table.column("results", width=210, stretch=True)
+        table.column("attempted_at", width=230, stretch=True)
         vertical_scrollbar = ttk.Scrollbar(
             table_frame,
             orient=tk.VERTICAL,
@@ -452,13 +458,13 @@ class WWMApp:
             filtered_rows = []
 
             for code, info in self.dm.data["code_pool"].items():
-                status = self._code_status_label(info)
+                status = self._code_status_label(
+                    info,
+                    selected_account if selected_account != "Tất cả" else None,
+                )
                 sources = ", ".join(info.get("sources", [])) or "Không rõ"
                 account_results = info.get("account_results", {})
-                results = ", ".join(
-                    f"{account}: {'thành công' if result == 'success' else 'thất bại'}"
-                    for account, result in account_results.items()
-                ) or "Chưa thử"
+                account_attempted_at = info.get("account_attempted_at", {})
 
                 if selected_status != "Tất cả" and status != selected_status:
                     continue
@@ -466,12 +472,34 @@ class WWMApp:
                     continue
                 if selected_account != "Tất cả" and selected_account not in account_results:
                     continue
+
+                if selected_account == "Tất cả":
+                    results = ", ".join(
+                        f"{account}: {'thành công' if result == 'success' else 'thất bại'}"
+                        for account, result in account_results.items()
+                    ) or "Chưa thử"
+                    attempted_at = ", ".join(
+                        f"{account}: {timestamp.replace('T', ' ')}"
+                        for account, timestamp in account_attempted_at.items()
+                    ) or "Chưa lưu"
+                else:
+                    result = account_results[selected_account]
+                    results = "Thành công" if result == "success" else "Thất bại"
+                    timestamp = account_attempted_at.get(selected_account)
+                    attempted_at = timestamp.replace("T", " ") if timestamp else "Chưa lưu"
+
                 if query and query not in " ".join((code, status, sources, results)).casefold():
                     continue
 
-                filtered_rows.append((code, info, status, sources, results))
+                filtered_rows.append((code, info, status, sources, results, attempted_at))
 
-            column_index = {"code": 0, "status": 2, "sources": 3, "results": 4}
+            column_index = {
+                "code": 0,
+                "status": 2,
+                "sources": 3,
+                "results": 4,
+                "attempted_at": 5,
+            }
             column = sort_state["column"]
             if column == "status":
                 status_order = {
@@ -492,12 +520,12 @@ class WWMApp:
                 )
 
             table.delete(*table.get_children())
-            for code, _info, status, sources_text, results in filtered_rows:
+            for code, _info, status, sources_text, results, attempted_at in filtered_rows:
                 table.insert(
                     "",
                     tk.END,
                     iid=code,
-                    values=(code, status, sources_text, results),
+                    values=(code, status, sources_text, results, attempted_at),
                 )
             count_label.config(text=f"Hiển thị {len(filtered_rows)} / {len(self.dm.data['code_pool'])} mã")
 
@@ -519,7 +547,8 @@ class WWMApp:
             ("code", "Code"),
             ("status", "Trạng thái"),
             ("sources", "Nguồn"),
-            ("results", "Kết quả theo tài khoản"),
+            ("results", "Kết quả"),
+            ("attempted_at", "Ngày giờ nhập"),
         ):
             table.heading(column, text=title, command=lambda col=column: sort_by(col))
 
@@ -536,25 +565,85 @@ class WWMApp:
         ).pack(side=tk.LEFT)
         tk.Button(
             button_row,
+            text="Copy code",
+            command=lambda: self._copy_selected_codes(table, window),
+        ).pack(side=tk.RIGHT, padx=(5, 0))
+        table.bind(
+            "<Control-c>",
+            lambda _event: self._copy_selected_codes(table, window),
+        )
+        tk.Button(
+            button_row,
             text="Đánh dấu hết hạn",
             command=lambda: self._set_selected_code_status(table, "dead", render_rows),
         ).pack(side=tk.RIGHT, padx=(5, 0))
         tk.Button(
             button_row,
-            text="Khôi phục về chưa xác nhận",
-            command=lambda: self._set_selected_code_status(table, "new", render_rows),
+            text="Đưa về mục 4",
+            command=lambda: self._return_selected_codes_to_pending(
+                table, account_var, render_rows
+            ),
         ).pack(side=tk.RIGHT)
         window.lift()
         window.focus_force()
 
+    def _copy_selected_codes(self, table, window):
+        selection = table.selection()
+        if not selection:
+            messagebox.showwarning("Chưa chọn code", "Hãy chọn một hoặc nhiều code trong bảng.")
+            return "break"
+        window.clipboard_clear()
+        window.clipboard_append("\n".join(selection))
+        window.update_idletasks()
+        return "break"
+
+    def _return_selected_codes_to_pending(self, table, account_var, refresh_table):
+        selection = table.selection()
+        if not selection:
+            messagebox.showwarning("Chưa chọn code", "Hãy chọn một hoặc nhiều code trong bảng.")
+            return
+        account_name = account_var.get()
+        if account_name == "Tất cả":
+            messagebox.showwarning(
+                "Chọn tài khoản",
+                "Hãy chọn một tài khoản cụ thể trong bộ lọc để đưa code về mục 4.",
+            )
+            return
+        if not messagebox.askyesno(
+            "Đưa code về mục 4",
+            f"Đưa {len(selection)} code về danh sách chờ của {account_name}?",
+        ):
+            return
+        try:
+            count = self.dm.return_codes_to_pending(account_name, selection)
+        except (KeyError, ValueError) as exc:
+            messagebox.showerror("Không thể đưa code về mục 4", str(exc))
+            return
+
+        self.combo_acc["values"] = self.dm.get_account_names()
+        self.acc_var.set(account_name)
+        self.on_account_changed()
+        refresh_table()
+        messagebox.showinfo(
+            "Đã đưa code về mục 4",
+            f"Đã đưa {count} code vào danh sách chờ của {account_name}.",
+        )
+
     @staticmethod
-    def _code_status_label(info):
+    def _code_status_label(info, account_name=None):
         status = info.get("status", "new")
-        if status == "valid":
-            return "Đã nhập thành công"
         if status == "dead":
             return "Đã đánh dấu hết hạn"
-        if any(result == "failed" for result in info.get("account_results", {}).values()):
+        results = info.get("account_results", {})
+        if account_name is not None:
+            result = results.get(account_name)
+            if result == "success":
+                return "Đã nhập thành công"
+            if result == "failed":
+                return "Thử thất bại (chưa rõ hạn)"
+        elif status == "valid":
+            return "Đã nhập thành công"
+        if any(result == "failed" for result in results.values()):
             return "Thử thất bại (chưa rõ hạn)"
         return "Chưa thử"
 
