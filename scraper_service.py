@@ -1,4 +1,6 @@
+import csv
 import re
+from datetime import datetime
 from urllib.parse import parse_qs, unquote, urlparse
 
 import requests
@@ -59,6 +61,7 @@ BLACKLIST_WORDS = {
 CODE_PATTERN = re.compile(r"\b[A-Za-z0-9]{6,20}\b")
 HEADING_TAGS = ("h1", "h2", "h3", "h4", "h5", "h6")
 ACTIVE_MARKERS = ("active code", "active gift", "mã đang hoạt động", "mã còn hạn")
+CODE_SECTION_MARKERS = ("code", "promo", "gift", "mã")
 EXPIRED_MARKERS = (
     "expired code",
     "expired gift",
@@ -70,14 +73,26 @@ EXPIRED_MARKERS = (
 
 
 class ScraperService:
+    CSV_FIELDNAMES = (
+        "Mã code",
+        "URL nguồn",
+        "Tên miền nguồn",
+        "Thời gian thu thập",
+        "Ghi chú",
+    )
+
     def __init__(self, data_manager):
         self.dm = data_manager
         self.headers = {
             "User-Agent": "WWMGiftcodeTool/1.0 (personal use)"
         }
+        self.last_scrape_records = []
 
     def fetch_from_urls(self, url_list):
         aggregated_codes = {}
+        scrape_records = []
+        recorded_sources = set()
+        scraped_at = datetime.now().astimezone().isoformat(timespec="seconds")
         report_lines = []
         successful_pages = 0
         valid_url_count = 0
@@ -110,7 +125,7 @@ class ScraperService:
                 continue
 
             try:
-                codes = self._extract_codes_from_html(page_html)
+                codes = self._extract_codes_from_html(page_html, url)
             except (TypeError, ValueError) as exc:
                 report_lines.append(f"{domain}: Không đọc được nội dung ({exc})")
                 continue
@@ -119,7 +134,23 @@ class ScraperService:
             report_lines.append(f"{domain}: Tìm thấy {len(codes)} mã tiềm năng")
             for code in codes:
                 aggregated_codes.setdefault(code, set()).add(domain)
+                record_key = (code, url)
+                if record_key not in recorded_sources:
+                    scrape_records.append(
+                        {
+                            "Mã code": code,
+                            "URL nguồn": url,
+                            "Tên miền nguồn": domain,
+                            "Thời gian thu thập": scraped_at,
+                            "Ghi chú": "Mã tiềm năng - cần xác minh trong game",
+                        }
+                    )
+                    recorded_sources.add(record_key)
 
+        self.last_scrape_records = sorted(
+            scrape_records,
+            key=lambda record: (record["Mã code"], record["URL nguồn"]),
+        )
         new_count, existing_count = self.dm.add_codes_with_sources(
             {code: sorted(sources) for code, sources in aggregated_codes.items()}
         )
@@ -132,6 +163,12 @@ class ScraperService:
             + "\nLưu ý: mã cào được là mã tiềm năng; cần thử trong game để xác nhận."
         )
         return successful_pages > 0, summary
+
+    def export_csv(self, file_path):
+        with open(file_path, "w", encoding="utf-8-sig", newline="") as csv_file:
+            writer = csv.DictWriter(csv_file, fieldnames=self.CSV_FIELDNAMES)
+            writer.writeheader()
+            writer.writerows(self.last_scrape_records)
 
     @staticmethod
     def _is_mediawiki_article_url(parsed_url):
@@ -207,8 +244,18 @@ class ScraperService:
         return rendered
 
     @classmethod
-    def _extract_codes_from_html(cls, html_text):
+    def _extract_codes_from_html(cls, html_text, source_url=""):
         soup = BeautifulSoup(html_text, "html.parser")
+        page_context = " ".join(
+            [
+                soup.title.get_text(" ", strip=True) if soup.title else "",
+                *(heading.get_text(" ", strip=True) for heading in soup.find_all("h1")),
+                source_url,
+            ]
+        ).casefold()
+        if not cls._is_wwm_context(page_context):
+            return []
+
         for tag in soup(("script", "style", "nav", "footer", "header", "aside", "noscript")):
             tag.decompose()
 
@@ -221,24 +268,66 @@ class ScraperService:
             and not cls._contains_marker(heading.get_text(" ", strip=True), EXPIRED_MARKERS)
         ]
 
-        candidates = []
+        codes = []
+        expired_elements = cls._expired_section_elements(headings)
         if active_headings:
-            for heading in active_headings:
-                candidates.extend(cls._section_candidates(heading, content))
+            candidates = list(
+                dict.fromkeys(
+                    element
+                    for heading in active_headings
+                    for element in cls._section_candidates(heading, content)
+                )
+            )
         else:
-            excluded = cls._expired_section_elements(headings)
+            code_headings = [
+                heading
+                for heading in headings
+                if cls._contains_marker(
+                    heading.get_text(" ", strip=True), CODE_SECTION_MARKERS
+                )
+                and not cls._contains_marker(
+                    heading.get_text(" ", strip=True), EXPIRED_MARKERS
+                )
+                and (
+                    cls._contains_marker(
+                        heading.get_text(" ", strip=True), ACTIVE_MARKERS
+                    )
+                    or cls._is_wwm_context(heading.get_text(" ", strip=True))
+                )
+            ]
             candidates = [
                 element
-                for element in content.find_all(["code", "strong", "b", "td", "li", "p"])
-                if element not in excluded
+                for element in content.find_all(True)
+                if element.has_attr("data-code")
+                or element.name == "code"
+                or (
+                    element.name == "input"
+                    and element.has_attr("value")
+                    and cls._is_code_input(element)
+                )
             ]
+            for heading in code_headings:
+                candidates.extend(cls._section_candidates(heading, content))
+            candidates = list(dict.fromkeys(candidates))
 
-        codes = []
         for element in candidates:
-            for match in CODE_PATTERN.findall(element.get_text(" ", strip=True)):
-                code = match.upper()
-                if cls._is_likely_code(code):
-                    codes.append(code)
+            if element in expired_elements or cls._inside_expired_markup(
+                element, content
+            ):
+                continue
+            if element.has_attr("data-code"):
+                cls._append_candidate_code(element.get("data-code"), codes)
+            if element.name == "input" and cls._is_code_input(element):
+                cls._append_candidate_code(element.get("value"), codes)
+            if element.name == "code" or element.name in {
+                "strong",
+                "b",
+                "td",
+                "li",
+                "p",
+            }:
+                cls._append_candidate_code(element.get_text(" ", strip=True), codes)
+
         return list(dict.fromkeys(codes))
 
     @classmethod
@@ -250,9 +339,49 @@ class ScraperService:
                 continue
             if element.name in HEADING_TAGS and int(element.name[1]) <= level:
                 break
-            if element.name in {"code", "strong", "b", "td", "li", "p"}:
+            if (
+                element.name in {"code", "strong", "b", "td", "li", "p"}
+                or element.has_attr("data-code")
+                or (element.name == "input" and cls._is_code_input(element))
+            ):
                 candidates.append(element)
         return candidates
+
+    @staticmethod
+    def _is_code_input(element):
+        classes = " ".join(element.get("class", [])).casefold()
+        aria_label = element.get("aria-label", "").casefold()
+        return "code" in classes or "clipboard" in classes or "code" in aria_label
+
+    @staticmethod
+    def _is_wwm_context(text):
+        normalized = re.sub(r"[^a-z0-9]+", " ", text.casefold())
+        return (
+            "where winds meet" in normalized
+            or "wherewindsmeet" in normalized
+            or re.search(r"\bwwm\b", normalized) is not None
+        )
+
+    @classmethod
+    def _append_candidate_code(cls, value, codes):
+        if not isinstance(value, str):
+            return
+        token = value.strip()
+        if CODE_PATTERN.fullmatch(token):
+            code = token.upper()
+            if cls._is_likely_code(code):
+                codes.append(code)
+
+    @staticmethod
+    def _inside_expired_markup(element, content):
+        while element is not None and element is not content:
+            markers = " ".join(
+                [str(element.get("id", "")), *element.get("class", [])]
+            ).casefold()
+            if any(marker in markers for marker in ("expired", "inactive", "dead")):
+                return True
+            element = element.parent
+        return False
 
     @classmethod
     def _expired_section_elements(cls, headings):
