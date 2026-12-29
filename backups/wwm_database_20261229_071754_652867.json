@@ -1,0 +1,6969 @@
+{
+    "coords": {
+        "open_btn": [
+            1031,
+            332
+        ],
+        "input_box": [
+            692,
+            550
+        ],
+        "confirm_btn": [
+            1019,
+            706
+        ],
+        "modal_color": [
+            31,
+            31,
+            32
+        ]
+    },
+    "delay": 2.5,
+    "urls": [
+        "https://codes.yar.gg/",
+        "https://where-winds-meet.fandom.com/wiki/Promotional_Codes",
+        "https://game8.co/games/Where-Winds-Meet/archives/564660",
+        "https://fptshop.com.vn/tin-tuc/giai-tri/code-where-winds-meet-193775",
+        "https://www.pocketgamer.com/where-winds-meet/codes/",
+        "https://wherewindsmeet.org/guides/codes"
+    ],
+    "code_pool": {
+        "INFORMATION": {
+            "status": "dead",
+            "sources": [
+                "game8.co",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FSTUDIO": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SOULSLIKE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MN6MXF8QPE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DQJXNYQNJ4": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CYMWMFCJDH": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HYXJRTA37F": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WM8E7JJF47": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CH8AJWFRRR": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FSA7JNANTP": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HXY33FXEFM": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "KC6T677DRY": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DFPYC6DPXQ": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "QMQW7RQJT6": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MEETINHM": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FHHXEYRJAN": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PJCXEP4MFT": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SWCQQQHWAE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "KPC346C44A": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "JJXDTKCD8Y": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TPCF3FEN6Y": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SY3KQQE8KR": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "NK4AJFPDWC": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "QTNJP7P4PC": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GOHOME123": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PALACE0528": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "Nhập tay",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HAPPY515": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "Nhập tay",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "QINCHUANGOGO": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "Nhập tay",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC1": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "OSCILATING": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC2": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC3": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC4": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC5": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC6": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC7": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC8": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DEVLOG2601": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TF33HXJMJC": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "Nhập tay",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "OSCILLATING": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "YYSLSTIB": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "NEWCODE123": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PLAYER": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "NAMEPLATE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMDEVTALK": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "Nhập tay",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMGLTIKTOK": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMGLYOUTUBE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWM251115": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMGO1115": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMGO1114": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RESONATING": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MELODY": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ROBLOX": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXCHANGE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FANPAGE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WEBSITE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GIFTCODE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LAPTOP": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GAMING": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "IPHONE": {
+            "status": "dead",
+            "sources": [
+                "fptshop.com.vn",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "QINCHUAN0430": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HEXIGOGO": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LIANGZHOU0402": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LIANGZHOUGO": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HEXI0306": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MEETINHEXI": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org",
+                "www.pocketgamer.com"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PALACEGO": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "wherewindsmeet.org"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MCETF6AKJM": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "XDKHDDPPKN": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "JMKADAWWWM": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HY6JJ74JTT": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "JXC8R8KMCW": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RNAT7QJ6X3": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RAXFT7K8R7": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ENOUGH": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "UPDATED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CHECKED": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EVERYTHING": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PERFECT": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ENHANCED": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "VISUALS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GAMEPLAY": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DISAPPOINT": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ARTICLE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "COVERS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LATEST": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "STRONGER": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXCLUSIVE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CUSTOMISATIONS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "OBTAINABLE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "1113HUTUOGO": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RMDR3H8YCP": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SJJK8MT6EQ": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TJ8F3XNC7K": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WX77AQ7DXR": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HM4DNFANHR": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "KRJ36RKCWP": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WD7H83YK7Y": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RQM7E8FHRT": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "QMNCQJKXRF": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ATF3EFXN7R": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CFJ4AK8WWE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "AFKH8T6E6E": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ANN7P66XMC4": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ANNFTA7RX7W": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GOOSELOVEU": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FINALTRUTH": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC9": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC10": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC11": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC12": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC13": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC14": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC15": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC16": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC17": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC18": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC19": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC20": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC21": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC22": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC23": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC24": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC25": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC26": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC27": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC28": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC29": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WWMQC30": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GOOSENEWS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HAPPYKID61": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REDEEM": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "INSTRUCTIONS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "METHOD": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REALLY": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MATTER": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PLATFORM": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SETTINGS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BUTTON": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SCREEN": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LITTLE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "OPTION": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXACTLY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SIMPLY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CORRECTLY": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RECEIVE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MAILBOX": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DEVELOPERS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WHENEVER": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BECOME": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "AVAILABLE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MEANTIME": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ANOTHER": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TWITCH": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "OFFICIAL": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WATCHING": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "STREAMS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PLAYERS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "AFFILIATED": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ACCOUNT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TUNING": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CREATE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CHARACTER": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MMORPG": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXPLORING": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ACCESS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BEAUTIFUL": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ACTUALLY": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CAPTIVATE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HIDDEN": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "THINGS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "UNCOVER": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SYSTEMS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PRESENT": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TITANS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PLAYED": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MMORPGS": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HONESTLY": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CLOSEST": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PLAYING": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GRINDING": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CONSTANTLY": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "INVESTING": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "OVERFIELD": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BLEACH": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RESONANCE": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DOWNLOAD": {
+            "status": "dead",
+            "sources": [
+                "www.pocketgamer.com",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REVIEWED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "INCLUDING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ACROSS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "AUTUMN": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WATERS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "OVERVIEW": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BALANCE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ANNOUNCEMENT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "APPEARANCES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LETTER": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PREVIEW": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ANNIVERSARY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PUBLISH": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "AGGREGATOR": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "STRINGS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "1015QINGZHOU": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REMAIN": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXCLUDED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ATTACHED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LABELED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CONFIRMED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "IMPORTANT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REPORTED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LEAKED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DISABLED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SOCIAL": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RATHER": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PROBLEM": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "IMPERIAL": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PALACE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TRACKERS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DURING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WINDOW": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "VERIFY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BEFORE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TREATING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ROTATE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "QUICKLY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LAUNCH": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CANDIDATE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GUARANTEE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REJECTS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "QINCHUAN": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CANDIDATES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BECAUSE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXPIRE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WITHOUT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WARNING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LIANGZHOU": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FOLLOW": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RETURNING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CATCHING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXPANSION": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BUNDLE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "INCLUDES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CHESTS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TRYING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ACCOUNTS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CAMPAIGNS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SMALLER": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "USEFUL": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MISSED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FREEBIES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DEVELOPER": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "COMMUNITIES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PREVIOUSLY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LISTED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXPIRY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ASSUMING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PRIORITIZE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "COMMUNITY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CAMPAIGN": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REPORT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REGION": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DEPENDENT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LIMITED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ALWAYS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BATCHES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ALREADY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REPORTS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CONFIRMATIONS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CHOOSE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GOOGLE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DIFFERENT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "INTENTS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TRACKS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ENTERED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "OUTFIT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "COSMETICS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "INSTEAD": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "APPEARANCE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PRESETS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "IMPORTED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "THROUGH": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REDEEMED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "POSTED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SAYING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PRACTICAL": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CHECKLIST": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RECENT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FAILED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RETRYING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CREATION": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TEASED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TRAILERS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "USUALLY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ISSUED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MAINTENANCE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GENEROUS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "UNIQUE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SHARED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "STREAMERS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "EXAMPLE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TYPICAL": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "INCLUDE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TEMPORARY": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "BOOSTS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "UPGRADE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MATERIALS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PARTNERED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "VISUAL": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "COMPENSATION": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SERVERS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "STRUGGLE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "APPEAR": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SOMETIMES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "DISTRIBUTE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CURRENCIES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CONSUMABLES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SYSTEM": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SELECT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "codes.yar.gg"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SUBMIT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ROUNDUP": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FRESHNESS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RESULT": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CONFIRMS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WHETHER": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "STRING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SEPARATE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CLAIMED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PLAYSTATION": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REJECTED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CLAIMS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FAILURES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SENSITIVE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FORCED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "RECYCLE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GUIDES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LINKED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "QINGZHOU": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FRIENDS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PENGLAI": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "COMMUNICATIONS": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "REFRESH": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PUBLIC": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PUBLISHES": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SHOULD": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "UNLOCK": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SHIPPED": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PROGRESSION": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "APPROACHING": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "INTENTION": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "GENTLE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "TAILWIND": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "PRESSURE": {
+            "status": "dead",
+            "sources": [
+                "wherewindsmeet.org",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MARKED": {
+            "status": "dead",
+            "sources": [
+                "codes.yar.gg",
+                "Kho cũ",
+                "Lịch sử cũ",
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "CURRENT": {
+            "status": "dead",
+            "sources": [
+                "codes.yar.gg",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "FILTER": {
+            "status": "dead",
+            "sources": [
+                "codes.yar.gg",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "COLLECT": {
+            "status": "dead",
+            "sources": [
+                "codes.yar.gg",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ASKING": {
+            "status": "dead",
+            "sources": [
+                "codes.yar.gg",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MESSAGES": {
+            "status": "dead",
+            "sources": [
+                "codes.yar.gg",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LANGUAGE": {
+            "status": "dead",
+            "sources": [
+                "codes.yar.gg",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SWITCH": {
+            "status": "dead",
+            "sources": [
+                "codes.yar.gg",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ADDED": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "SINCE": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "YOUR": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "LAST": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "VISIT": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ANNQT74EFXC": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "failed",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNHKMPMQQY": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNP8H88PHX": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN6RCNQJ4Y": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN7N8DP4P3": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNCTYMNX7J": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNKDWDMRX3": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNCN78X7TW": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNCXFTTD4T": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNFM8D776A": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNQ3NTEWQ8": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNPTKR4DEE": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN7PFW7HXJ": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNFQYEXW3T": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNME3WKTFF": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNR7TCN7CF": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNKRCCAPTP": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNK4TMYHRY": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNEH4ACHH3": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WWM1114PARTY": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "ANNKQ7Q7H68": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN3RRDK3TW": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNCCHCYFXA": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN3CJ7AENH": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNTP6FAE4K": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNYCPQTDX3": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNKFAFR87D": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNDQMQTHWD": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNMX64J3QF": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN47J6J7RR": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANND4F3KHDM": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNF6TH8X4P": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNWTTDF8JW": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNH34RY4DK": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNNXK38RMC": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN84RHMTEM": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNHJDT4KX7": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNME44KMT8": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "failed",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN4DAT3KK3": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNNJDQ7RKT": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNFQPHK7P8": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNC6F88PER": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNCTPNRF8W": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNEFC4QKKE": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN3TEJXQDD": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNKK3FCEEA": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WWM26ANNIBASH": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNFR6NMTXA": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNDWTFD7QE": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNCYADXETW": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNK6QH8X6C": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNRTXX4AEW": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN78WJHH4W": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNA3KWDD7R": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN7QHAN4YJ": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNKNQ7XCAT": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "failed"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNYPNPMA6T": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN7PY8EY6Y": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNY44AFTAJ": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNMEQXP8E6": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANN4H6CQFE3": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNN4FW3FP7": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ANNJK7CF4MC": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WWMBEYOND": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "USED": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {}
+        },
+        "BELOW": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {}
+        },
+        "11GOOSE14GIFT": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:59:16+07:00"
+            }
+        },
+        "WWMRDTWIKIGO": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:59:21+07:00"
+            }
+        },
+        "WWMR3DD1T11": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:59:25+07:00"
+            }
+        },
+        "WWMHUTUO": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:59:29+07:00"
+            }
+        },
+        "WWMR3DD1T10": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:59:33+07:00"
+            }
+        },
+        "WWMXATM3": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:59:37+07:00"
+            }
+        },
+        "WWM20261114": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:59:41+07:00"
+            }
+        },
+        "WWMXATM0501": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:59:45+07:00"
+            }
+        },
+        "ESWAQTKQXF": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "CNTJWEP37H": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "XKW8CPPJ4J": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "DTXRT3JKH8": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ASF3M3Q7TH": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "HJ6FQXCJ36": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WWMUTD10": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "YM4HTEP6H8": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WEJQM7HX8P": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "JJ4KC6T776": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "YM64NYHDD8": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MKF6DN3EW3": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "DA4X48NY3W": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "HTMT6YTFPD": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "PS8WWA6RYA": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "QKJ4KTTRJR": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "QRTENK8MRD": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "SC3RYC6NY3": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "CPQHXFXQ8J": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WWMR3DD1T12": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MWJNXPWXMC": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "KPEF3AYWEH": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "XKQTCC3TCA": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "XRTW8FPFNT": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:57:32+07:00"
+            }
+        },
+        "KJYDRHWHDD": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "XH4FTKCFJ4": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "SRWKJ8FDHM": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "FY6RCNYFDY": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "QNPX36TPHE": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "XQWTWX7M7W": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MW8RXFNHNH": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "SSFMJTK7MK": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MSPA8M36WN": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "HK3D7XK3QF": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "RSQ6CJD4W7": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "HA38K4YA86": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MXNHAQ366R": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "RF8XPAY4Y4": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "SM6RPHFRAK": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "EEFF64XHEJ": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "KM7HYYM64M": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "HEEDF4QYY7": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "CAYPHM3TXH": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "FHPNKD7XNE": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "KS836RM6X6": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "PDHDJNAQJM": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "XC3FFWPQAX": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "NS37634FRA": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WKRR33MPPN": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "KQ6EJ467QY": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "RE3HHNATA7": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "TQMD3H6R3Y": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "CHRCMKKQC7": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MJRT76C4TP": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "KW3PATJ7QM": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "YHADNKEFPN": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "FEQFACE3FN": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WDKRK3JH6N": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "JJKCJPNNF8": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "XTERRFWE8A": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "EP88QCTCAK": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WN8YHEFFRD": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "DDX8HYXQRX": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "RN3TFHAWY4": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "HMM378WCPJ": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "CXNJCWN3RP": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MAJMNEXXKR": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "KHWCRT7Q66": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "KCFR8TYCK7": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "NE63W66HRH": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "YY7KRMPKWY": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "NF8FN4M8DD": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ARDWPWTPJJ": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Raphic": "success",
+                "Sworsk": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "RSHXPWTNW6C": {
+            "status": "dead",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "failed"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:57:36+07:00"
+            }
+        },
+        "RSHX8JMPJRN": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "PXPF4JRHHW": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MTYF636WRH": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:57:40+07:00"
+            }
+        },
+        "FF4RQEQFYH": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:57:45+07:00"
+            }
+        },
+        "HSETF4NMF6": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WTQHKPDXWC": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:57:50+07:00"
+            }
+        },
+        "QCAXEP36AT": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:57:55+07:00"
+            }
+        },
+        "PXK6HWXFDY": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {
+                "Raphic": "2026-12-28T17:58:00+07:00"
+            }
+        },
+        "TQM44YTHA8": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MXETEYX4JD": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "FE6WQ3F7FH": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "DXQ7HA36K6": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MAMFX37F63": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "FKPHKY3FKQ": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "FJD8NFJE7E": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "QNX3R3A4T6": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "MYXQEXFPY7": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "DYWFCXFKCX": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "JMF8RH3XAW": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "AD83CH447F": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "EQ48QF8HWQ": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "FNNMQ44X6C": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "ATHWYQ4FYA": {
+            "status": "valid",
+            "sources": [
+                "Nhập tay",
+                "Kho cũ",
+                "Lịch sử cũ"
+            ],
+            "account_results": {
+                "Sworsk": "success",
+                "Raphic": "success"
+            },
+            "account_attempted_at": {}
+        },
+        "WQWWQH6TYP": {
+            "status": "new",
+            "sources": [
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "WF4FKDPNC3": {
+            "status": "new",
+            "sources": [
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "HJA8F83CJ6": {
+            "status": "new",
+            "sources": [
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "XEA8RPWDYM": {
+            "status": "new",
+            "sources": [
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "KQKJ3K3MHN": {
+            "status": "new",
+            "sources": [
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "JKJPH4JKMT": {
+            "status": "new",
+            "sources": [
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "MP6JKJEE6E": {
+            "status": "new",
+            "sources": [
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        },
+        "KEAWY74YDN": {
+            "status": "new",
+            "sources": [
+                "Nhập tay"
+            ],
+            "account_results": {},
+            "account_attempted_at": {}
+        }
+    },
+    "all_codes": [
+        "INFORMATION",
+        "FSTUDIO",
+        "SOULSLIKE",
+        "MN6MXF8QPE",
+        "DQJXNYQNJ4",
+        "CYMWMFCJDH",
+        "HYXJRTA37F",
+        "WM8E7JJF47",
+        "CH8AJWFRRR",
+        "FSA7JNANTP",
+        "HXY33FXEFM",
+        "KC6T677DRY",
+        "DFPYC6DPXQ",
+        "QMQW7RQJT6",
+        "MEETINHM",
+        "FHHXEYRJAN",
+        "PJCXEP4MFT",
+        "SWCQQQHWAE",
+        "KPC346C44A",
+        "JJXDTKCD8Y",
+        "TPCF3FEN6Y",
+        "SY3KQQE8KR",
+        "NK4AJFPDWC",
+        "QTNJP7P4PC",
+        "GOHOME123",
+        "PALACE0528",
+        "HAPPY515",
+        "QINCHUANGOGO",
+        "WWMQC1",
+        "OSCILATING",
+        "WWMQC2",
+        "WWMQC3",
+        "WWMQC4",
+        "WWMQC5",
+        "WWMQC6",
+        "WWMQC7",
+        "WWMQC8",
+        "DEVLOG2601",
+        "TF33HXJMJC",
+        "OSCILLATING",
+        "YYSLSTIB",
+        "NEWCODE123",
+        "PLAYER",
+        "NAMEPLATE",
+        "WWMDEVTALK",
+        "WWMGLTIKTOK",
+        "WWMGLYOUTUBE",
+        "WWM251115",
+        "WWMGO1115",
+        "WWMGO1114",
+        "RESONATING",
+        "MELODY",
+        "ROBLOX",
+        "EXCHANGE",
+        "FANPAGE",
+        "WEBSITE",
+        "GIFTCODE",
+        "LAPTOP",
+        "GAMING",
+        "IPHONE",
+        "QINCHUAN0430",
+        "HEXIGOGO",
+        "LIANGZHOU0402",
+        "LIANGZHOUGO",
+        "HEXI0306",
+        "MEETINHEXI",
+        "PALACEGO",
+        "MCETF6AKJM",
+        "XDKHDDPPKN",
+        "JMKADAWWWM",
+        "HY6JJ74JTT",
+        "JXC8R8KMCW",
+        "RNAT7QJ6X3",
+        "RAXFT7K8R7",
+        "ENOUGH",
+        "UPDATED",
+        "CHECKED",
+        "EVERYTHING",
+        "PERFECT",
+        "ENHANCED",
+        "VISUALS",
+        "GAMEPLAY",
+        "DISAPPOINT",
+        "ARTICLE",
+        "COVERS",
+        "LATEST",
+        "STRONGER",
+        "EXCLUSIVE",
+        "CUSTOMISATIONS",
+        "OBTAINABLE",
+        "1113HUTUOGO",
+        "RMDR3H8YCP",
+        "SJJK8MT6EQ",
+        "TJ8F3XNC7K",
+        "WX77AQ7DXR",
+        "HM4DNFANHR",
+        "KRJ36RKCWP",
+        "WD7H83YK7Y",
+        "RQM7E8FHRT",
+        "QMNCQJKXRF",
+        "ATF3EFXN7R",
+        "CFJ4AK8WWE",
+        "AFKH8T6E6E",
+        "ANN7P66XMC4",
+        "ANNFTA7RX7W",
+        "GOOSELOVEU",
+        "FINALTRUTH",
+        "WWMQC9",
+        "WWMQC10",
+        "WWMQC11",
+        "WWMQC12",
+        "WWMQC13",
+        "WWMQC14",
+        "WWMQC15",
+        "WWMQC16",
+        "WWMQC17",
+        "WWMQC18",
+        "WWMQC19",
+        "WWMQC20",
+        "WWMQC21",
+        "WWMQC22",
+        "WWMQC23",
+        "WWMQC24",
+        "WWMQC25",
+        "WWMQC26",
+        "WWMQC27",
+        "WWMQC28",
+        "WWMQC29",
+        "WWMQC30",
+        "GOOSENEWS",
+        "HAPPYKID61",
+        "REDEEM",
+        "INSTRUCTIONS",
+        "METHOD",
+        "REALLY",
+        "MATTER",
+        "PLATFORM",
+        "SETTINGS",
+        "BUTTON",
+        "SCREEN",
+        "LITTLE",
+        "OPTION",
+        "EXACTLY",
+        "SIMPLY",
+        "CORRECTLY",
+        "RECEIVE",
+        "MAILBOX",
+        "DEVELOPERS",
+        "WHENEVER",
+        "BECOME",
+        "AVAILABLE",
+        "MEANTIME",
+        "ANOTHER",
+        "TWITCH",
+        "OFFICIAL",
+        "WATCHING",
+        "STREAMS",
+        "PLAYERS",
+        "AFFILIATED",
+        "ACCOUNT",
+        "TUNING",
+        "CREATE",
+        "CHARACTER",
+        "MMORPG",
+        "EXPLORING",
+        "ACCESS",
+        "BEAUTIFUL",
+        "ACTUALLY",
+        "CAPTIVATE",
+        "HIDDEN",
+        "THINGS",
+        "UNCOVER",
+        "SYSTEMS",
+        "PRESENT",
+        "TITANS",
+        "PLAYED",
+        "MMORPGS",
+        "HONESTLY",
+        "CLOSEST",
+        "PLAYING",
+        "GRINDING",
+        "CONSTANTLY",
+        "INVESTING",
+        "OVERFIELD",
+        "BLEACH",
+        "RESONANCE",
+        "DOWNLOAD",
+        "REVIEWED",
+        "INCLUDING",
+        "ACROSS",
+        "AUTUMN",
+        "WATERS",
+        "OVERVIEW",
+        "BALANCE",
+        "ANNOUNCEMENT",
+        "APPEARANCES",
+        "LETTER",
+        "PREVIEW",
+        "ANNIVERSARY",
+        "PUBLISH",
+        "AGGREGATOR",
+        "STRINGS",
+        "1015QINGZHOU",
+        "REMAIN",
+        "EXCLUDED",
+        "ATTACHED",
+        "LABELED",
+        "CONFIRMED",
+        "IMPORTANT",
+        "REPORTED",
+        "LEAKED",
+        "DISABLED",
+        "SOCIAL",
+        "RATHER",
+        "PROBLEM",
+        "IMPERIAL",
+        "PALACE",
+        "TRACKERS",
+        "DURING",
+        "WINDOW",
+        "VERIFY",
+        "BEFORE",
+        "TREATING",
+        "ROTATE",
+        "QUICKLY",
+        "LAUNCH",
+        "CANDIDATE",
+        "GUARANTEE",
+        "REJECTS",
+        "QINCHUAN",
+        "CANDIDATES",
+        "BECAUSE",
+        "EXPIRE",
+        "WITHOUT",
+        "WARNING",
+        "LIANGZHOU",
+        "FOLLOW",
+        "RETURNING",
+        "CATCHING",
+        "EXPANSION",
+        "BUNDLE",
+        "INCLUDES",
+        "CHESTS",
+        "TRYING",
+        "ACCOUNTS",
+        "CAMPAIGNS",
+        "SMALLER",
+        "USEFUL",
+        "MISSED",
+        "FREEBIES",
+        "DEVELOPER",
+        "COMMUNITIES",
+        "PREVIOUSLY",
+        "LISTED",
+        "EXPIRY",
+        "ASSUMING",
+        "PRIORITIZE",
+        "COMMUNITY",
+        "CAMPAIGN",
+        "REPORT",
+        "REGION",
+        "DEPENDENT",
+        "LIMITED",
+        "ALWAYS",
+        "BATCHES",
+        "ALREADY",
+        "REPORTS",
+        "CONFIRMATIONS",
+        "CHOOSE",
+        "GOOGLE",
+        "DIFFERENT",
+        "INTENTS",
+        "TRACKS",
+        "ENTERED",
+        "OUTFIT",
+        "COSMETICS",
+        "INSTEAD",
+        "APPEARANCE",
+        "PRESETS",
+        "IMPORTED",
+        "THROUGH",
+        "REDEEMED",
+        "POSTED",
+        "SAYING",
+        "PRACTICAL",
+        "CHECKLIST",
+        "RECENT",
+        "FAILED",
+        "RETRYING",
+        "CREATION",
+        "TEASED",
+        "TRAILERS",
+        "USUALLY",
+        "ISSUED",
+        "MAINTENANCE",
+        "GENEROUS",
+        "UNIQUE",
+        "SHARED",
+        "STREAMERS",
+        "EXAMPLE",
+        "TYPICAL",
+        "INCLUDE",
+        "TEMPORARY",
+        "BOOSTS",
+        "UPGRADE",
+        "MATERIALS",
+        "PARTNERED",
+        "VISUAL",
+        "COMPENSATION",
+        "SERVERS",
+        "STRUGGLE",
+        "APPEAR",
+        "SOMETIMES",
+        "DISTRIBUTE",
+        "CURRENCIES",
+        "CONSUMABLES",
+        "SYSTEM",
+        "SELECT",
+        "SUBMIT",
+        "ROUNDUP",
+        "FRESHNESS",
+        "RESULT",
+        "CONFIRMS",
+        "WHETHER",
+        "STRING",
+        "SEPARATE",
+        "CLAIMED",
+        "PLAYSTATION",
+        "REJECTED",
+        "CLAIMS",
+        "FAILURES",
+        "SENSITIVE",
+        "FORCED",
+        "RECYCLE",
+        "GUIDES",
+        "LINKED",
+        "QINGZHOU",
+        "FRIENDS",
+        "PENGLAI",
+        "COMMUNICATIONS",
+        "REFRESH",
+        "PUBLIC",
+        "PUBLISHES",
+        "SHOULD",
+        "UNLOCK",
+        "SHIPPED",
+        "PROGRESSION",
+        "APPROACHING",
+        "INTENTION",
+        "GENTLE",
+        "TAILWIND",
+        "PRESSURE",
+        "MARKED",
+        "CURRENT",
+        "FILTER",
+        "COLLECT",
+        "ASKING",
+        "MESSAGES",
+        "LANGUAGE",
+        "SWITCH",
+        "ADDED",
+        "SINCE",
+        "YOUR",
+        "LAST",
+        "VISIT",
+        "ANNQT74EFXC",
+        "ANNHKMPMQQY",
+        "ANNP8H88PHX",
+        "ANN6RCNQJ4Y",
+        "ANN7N8DP4P3",
+        "ANNCTYMNX7J",
+        "ANNKDWDMRX3",
+        "ANNCN78X7TW",
+        "ANNCXFTTD4T",
+        "ANNFM8D776A",
+        "ANNQ3NTEWQ8",
+        "ANNPTKR4DEE",
+        "ANN7PFW7HXJ",
+        "ANNFQYEXW3T",
+        "ANNME3WKTFF",
+        "ANNR7TCN7CF",
+        "ANNKRCCAPTP",
+        "ANNK4TMYHRY",
+        "ANNEH4ACHH3",
+        "WWM1114PARTY",
+        "ANNKQ7Q7H68",
+        "ANN3RRDK3TW",
+        "ANNCCHCYFXA",
+        "ANN3CJ7AENH",
+        "ANNTP6FAE4K",
+        "ANNYCPQTDX3",
+        "ANNKFAFR87D",
+        "ANNDQMQTHWD",
+        "ANNMX64J3QF",
+        "ANN47J6J7RR",
+        "ANND4F3KHDM",
+        "ANNF6TH8X4P",
+        "ANNWTTDF8JW",
+        "ANNH34RY4DK",
+        "ANNNXK38RMC",
+        "ANN84RHMTEM",
+        "ANNHJDT4KX7",
+        "ANNME44KMT8",
+        "ANN4DAT3KK3",
+        "ANNNJDQ7RKT",
+        "ANNFQPHK7P8",
+        "ANNC6F88PER",
+        "ANNCTPNRF8W",
+        "ANNEFC4QKKE",
+        "ANN3TEJXQDD",
+        "ANNKK3FCEEA",
+        "WWM26ANNIBASH",
+        "ANNFR6NMTXA",
+        "ANNDWTFD7QE",
+        "ANNCYADXETW",
+        "ANNK6QH8X6C",
+        "ANNRTXX4AEW",
+        "ANN78WJHH4W",
+        "ANNA3KWDD7R",
+        "ANN7QHAN4YJ",
+        "ANNKNQ7XCAT",
+        "ANNYPNPMA6T",
+        "ANN7PY8EY6Y",
+        "ANNY44AFTAJ",
+        "ANNMEQXP8E6",
+        "ANN4H6CQFE3",
+        "ANNN4FW3FP7",
+        "ANNJK7CF4MC",
+        "WWMBEYOND",
+        "USED",
+        "BELOW",
+        "11GOOSE14GIFT",
+        "WWMRDTWIKIGO",
+        "WWMR3DD1T11",
+        "WWMHUTUO",
+        "WWMR3DD1T10",
+        "WWMXATM3",
+        "WWM20261114",
+        "WWMXATM0501",
+        "ESWAQTKQXF",
+        "CNTJWEP37H",
+        "XKW8CPPJ4J",
+        "DTXRT3JKH8",
+        "ASF3M3Q7TH",
+        "HJ6FQXCJ36",
+        "WWMUTD10",
+        "YM4HTEP6H8",
+        "WEJQM7HX8P",
+        "JJ4KC6T776",
+        "YM64NYHDD8",
+        "MKF6DN3EW3",
+        "DA4X48NY3W",
+        "HTMT6YTFPD",
+        "PS8WWA6RYA",
+        "QKJ4KTTRJR",
+        "QRTENK8MRD",
+        "SC3RYC6NY3",
+        "CPQHXFXQ8J",
+        "WWMR3DD1T12",
+        "MWJNXPWXMC",
+        "KPEF3AYWEH",
+        "XKQTCC3TCA",
+        "XRTW8FPFNT",
+        "KJYDRHWHDD",
+        "XH4FTKCFJ4",
+        "SRWKJ8FDHM",
+        "FY6RCNYFDY",
+        "QNPX36TPHE",
+        "XQWTWX7M7W",
+        "MW8RXFNHNH",
+        "SSFMJTK7MK",
+        "MSPA8M36WN",
+        "HK3D7XK3QF",
+        "RSQ6CJD4W7",
+        "HA38K4YA86",
+        "MXNHAQ366R",
+        "RF8XPAY4Y4",
+        "SM6RPHFRAK",
+        "EEFF64XHEJ",
+        "KM7HYYM64M",
+        "HEEDF4QYY7",
+        "CAYPHM3TXH",
+        "FHPNKD7XNE",
+        "KS836RM6X6",
+        "PDHDJNAQJM",
+        "XC3FFWPQAX",
+        "NS37634FRA",
+        "WKRR33MPPN",
+        "KQ6EJ467QY",
+        "RE3HHNATA7",
+        "TQMD3H6R3Y",
+        "CHRCMKKQC7",
+        "MJRT76C4TP",
+        "KW3PATJ7QM",
+        "YHADNKEFPN",
+        "FEQFACE3FN",
+        "WDKRK3JH6N",
+        "JJKCJPNNF8",
+        "XTERRFWE8A",
+        "EP88QCTCAK",
+        "WN8YHEFFRD",
+        "DDX8HYXQRX",
+        "RN3TFHAWY4",
+        "HMM378WCPJ",
+        "CXNJCWN3RP",
+        "MAJMNEXXKR",
+        "KHWCRT7Q66",
+        "KCFR8TYCK7",
+        "NE63W66HRH",
+        "YY7KRMPKWY",
+        "NF8FN4M8DD",
+        "ARDWPWTPJJ",
+        "RSHXPWTNW6C",
+        "RSHX8JMPJRN",
+        "PXPF4JRHHW",
+        "MTYF636WRH",
+        "FF4RQEQFYH",
+        "HSETF4NMF6",
+        "WTQHKPDXWC",
+        "QCAXEP36AT",
+        "PXK6HWXFDY",
+        "TQM44YTHA8",
+        "MXETEYX4JD",
+        "FE6WQ3F7FH",
+        "DXQ7HA36K6",
+        "MAMFX37F63",
+        "FKPHKY3FKQ",
+        "FJD8NFJE7E",
+        "QNX3R3A4T6",
+        "MYXQEXFPY7",
+        "DYWFCXFKCX",
+        "JMF8RH3XAW",
+        "AD83CH447F",
+        "EQ48QF8HWQ",
+        "FNNMQ44X6C",
+        "ATHWYQ4FYA",
+        "WQWWQH6TYP",
+        "WF4FKDPNC3",
+        "HJA8F83CJ6",
+        "XEA8RPWDYM",
+        "KQKJ3K3MHN",
+        "JKJPH4JKMT",
+        "MP6JKJEE6E",
+        "KEAWY74YDN"
+    ],
+    "accounts": {
+        "Raphic": {
+            "used_codes": [
+                "ANNQT74EFXC",
+                "ANNHKMPMQQY",
+                "ANNP8H88PHX",
+                "ANN6RCNQJ4Y",
+                "ANN7N8DP4P3",
+                "ANNCTYMNX7J",
+                "ANNKDWDMRX3",
+                "ANNCN78X7TW",
+                "ANNCXFTTD4T",
+                "ANNFM8D776A",
+                "ANNQ3NTEWQ8",
+                "ANNPTKR4DEE",
+                "ANN7PFW7HXJ",
+                "ANNFQYEXW3T",
+                "ANNME3WKTFF",
+                "ANNR7TCN7CF",
+                "ANNKRCCAPTP",
+                "ANNK4TMYHRY",
+                "ANNEH4ACHH3",
+                "ANNKQ7Q7H68",
+                "ANN3RRDK3TW",
+                "ANNCCHCYFXA",
+                "ANN3CJ7AENH",
+                "ANNTP6FAE4K",
+                "ANNYCPQTDX3",
+                "ANNKFAFR87D",
+                "ANNDQMQTHWD",
+                "ANNMX64J3QF",
+                "ANN47J6J7RR",
+                "ANND4F3KHDM",
+                "ANNF6TH8X4P",
+                "ANNWTTDF8JW",
+                "ANNH34RY4DK",
+                "ANNNXK38RMC",
+                "ANN84RHMTEM",
+                "ANNHJDT4KX7",
+                "ANNME44KMT8",
+                "ANN4DAT3KK3",
+                "ANNNJDQ7RKT",
+                "ANNFQPHK7P8",
+                "ANNC6F88PER",
+                "ANNCTPNRF8W",
+                "ANNEFC4QKKE",
+                "ANN3TEJXQDD",
+                "ANNKK3FCEEA",
+                "WWM26ANNIBASH",
+                "ANNFR6NMTXA",
+                "ANNDWTFD7QE",
+                "ANNCYADXETW",
+                "ANNK6QH8X6C",
+                "ANNRTXX4AEW",
+                "ANN78WJHH4W",
+                "ANNA3KWDD7R",
+                "ANN7QHAN4YJ",
+                "ANNKNQ7XCAT",
+                "ANNYPNPMA6T",
+                "ANN7PY8EY6Y",
+                "ANNY44AFTAJ",
+                "ANNMEQXP8E6",
+                "ANN4H6CQFE3",
+                "ANNN4FW3FP7",
+                "ANNJK7CF4MC",
+                "WWMBEYOND",
+                "USED",
+                "BELOW",
+                "ESWAQTKQXF",
+                "CNTJWEP37H",
+                "XKW8CPPJ4J",
+                "DTXRT3JKH8",
+                "ASF3M3Q7TH",
+                "HJ6FQXCJ36",
+                "WWMUTD10",
+                "YM4HTEP6H8",
+                "WEJQM7HX8P",
+                "JJ4KC6T776",
+                "YM64NYHDD8",
+                "MKF6DN3EW3",
+                "DA4X48NY3W",
+                "HTMT6YTFPD",
+                "PS8WWA6RYA",
+                "QKJ4KTTRJR",
+                "QRTENK8MRD",
+                "SC3RYC6NY3",
+                "CPQHXFXQ8J",
+                "WWMR3DD1T12",
+                "MWJNXPWXMC",
+                "KPEF3AYWEH",
+                "XKQTCC3TCA",
+                "KJYDRHWHDD",
+                "XH4FTKCFJ4",
+                "SRWKJ8FDHM",
+                "FY6RCNYFDY",
+                "QNPX36TPHE",
+                "XQWTWX7M7W",
+                "MW8RXFNHNH",
+                "SSFMJTK7MK",
+                "MSPA8M36WN",
+                "HK3D7XK3QF",
+                "RSQ6CJD4W7",
+                "HA38K4YA86",
+                "MXNHAQ366R",
+                "RF8XPAY4Y4",
+                "SM6RPHFRAK",
+                "EEFF64XHEJ",
+                "KM7HYYM64M",
+                "HEEDF4QYY7",
+                "CAYPHM3TXH",
+                "FHPNKD7XNE",
+                "KS836RM6X6",
+                "PDHDJNAQJM",
+                "XC3FFWPQAX",
+                "NS37634FRA",
+                "WKRR33MPPN",
+                "KQ6EJ467QY",
+                "RE3HHNATA7",
+                "TQMD3H6R3Y",
+                "CHRCMKKQC7",
+                "MJRT76C4TP",
+                "KW3PATJ7QM",
+                "YHADNKEFPN",
+                "FEQFACE3FN",
+                "WDKRK3JH6N",
+                "JJKCJPNNF8",
+                "XTERRFWE8A",
+                "EP88QCTCAK",
+                "WN8YHEFFRD",
+                "DDX8HYXQRX",
+                "RN3TFHAWY4",
+                "HMM378WCPJ",
+                "CXNJCWN3RP",
+                "MAJMNEXXKR",
+                "KHWCRT7Q66",
+                "KCFR8TYCK7",
+                "NE63W66HRH",
+                "YY7KRMPKWY",
+                "NF8FN4M8DD",
+                "ARDWPWTPJJ",
+                "RSHX8JMPJRN",
+                "PXPF4JRHHW",
+                "HSETF4NMF6",
+                "TQM44YTHA8",
+                "MXETEYX4JD",
+                "FE6WQ3F7FH",
+                "DXQ7HA36K6",
+                "MAMFX37F63",
+                "FKPHKY3FKQ",
+                "FJD8NFJE7E",
+                "QNX3R3A4T6",
+                "MYXQEXFPY7",
+                "DYWFCXFKCX",
+                "JMF8RH3XAW",
+                "AD83CH447F",
+                "EQ48QF8HWQ",
+                "FNNMQ44X6C",
+                "ATHWYQ4FYA",
+                "XRTW8FPFNT",
+                "RSHXPWTNW6C",
+                "MTYF636WRH",
+                "FF4RQEQFYH",
+                "WTQHKPDXWC",
+                "QCAXEP36AT",
+                "PXK6HWXFDY",
+                "11GOOSE14GIFT",
+                "WWMRDTWIKIGO",
+                "WWMR3DD1T11",
+                "WWMHUTUO",
+                "WWMR3DD1T10",
+                "WWMXATM3",
+                "WWM20261114",
+                "WWMXATM0501"
+            ]
+        },
+        "Sworsk": {
+            "used_codes": [
+                "ANNQT74EFXC",
+                "ANNHKMPMQQY",
+                "ANNP8H88PHX",
+                "ANN6RCNQJ4Y",
+                "ANN7N8DP4P3",
+                "ANNCTYMNX7J",
+                "ANNKDWDMRX3",
+                "ANNCN78X7TW",
+                "ANNCXFTTD4T",
+                "ANNFM8D776A",
+                "ANNQ3NTEWQ8",
+                "ANNPTKR4DEE",
+                "ANN7PFW7HXJ",
+                "ANNFQYEXW3T",
+                "ANNME3WKTFF",
+                "ANNR7TCN7CF",
+                "ANNKRCCAPTP",
+                "ANNK4TMYHRY",
+                "ANNEH4ACHH3",
+                "ANNKQ7Q7H68",
+                "ANN3RRDK3TW",
+                "ANNCCHCYFXA",
+                "ANN3CJ7AENH",
+                "ANNTP6FAE4K",
+                "ANNYCPQTDX3",
+                "ANNKFAFR87D",
+                "ANNDQMQTHWD",
+                "ANNMX64J3QF",
+                "ANN47J6J7RR",
+                "ANND4F3KHDM",
+                "ANNF6TH8X4P",
+                "ANNWTTDF8JW",
+                "ANNH34RY4DK",
+                "ANNNXK38RMC",
+                "ANN84RHMTEM",
+                "ANNHJDT4KX7",
+                "ANNME44KMT8",
+                "ANN4DAT3KK3",
+                "ANNNJDQ7RKT",
+                "ANNFQPHK7P8",
+                "ANNC6F88PER",
+                "ANNCTPNRF8W",
+                "ANNEFC4QKKE",
+                "ANN3TEJXQDD",
+                "ANNKK3FCEEA",
+                "WWM26ANNIBASH",
+                "ANNFR6NMTXA",
+                "ANNDWTFD7QE",
+                "ANNCYADXETW",
+                "ANNK6QH8X6C",
+                "ANNRTXX4AEW",
+                "ANN78WJHH4W",
+                "ANNA3KWDD7R",
+                "ANN7QHAN4YJ",
+                "ANNKNQ7XCAT",
+                "ANNYPNPMA6T",
+                "ANN7PY8EY6Y",
+                "ANNY44AFTAJ",
+                "ANNMEQXP8E6",
+                "ANN4H6CQFE3",
+                "ANNN4FW3FP7",
+                "ANNJK7CF4MC",
+                "ESWAQTKQXF",
+                "CNTJWEP37H",
+                "XKW8CPPJ4J",
+                "DTXRT3JKH8",
+                "ASF3M3Q7TH",
+                "HJ6FQXCJ36",
+                "WWMUTD10",
+                "YM4HTEP6H8",
+                "WEJQM7HX8P",
+                "JJ4KC6T776",
+                "YM64NYHDD8",
+                "MKF6DN3EW3",
+                "DA4X48NY3W",
+                "HTMT6YTFPD",
+                "PS8WWA6RYA",
+                "QKJ4KTTRJR",
+                "QRTENK8MRD",
+                "SC3RYC6NY3",
+                "CPQHXFXQ8J",
+                "WWMR3DD1T12",
+                "MWJNXPWXMC",
+                "KPEF3AYWEH",
+                "XKQTCC3TCA",
+                "XRTW8FPFNT",
+                "KJYDRHWHDD",
+                "XH4FTKCFJ4",
+                "SRWKJ8FDHM",
+                "FY6RCNYFDY",
+                "QNPX36TPHE",
+                "XQWTWX7M7W",
+                "MW8RXFNHNH",
+                "SSFMJTK7MK",
+                "MSPA8M36WN",
+                "HK3D7XK3QF",
+                "RSQ6CJD4W7",
+                "HA38K4YA86",
+                "MXNHAQ366R",
+                "RF8XPAY4Y4",
+                "SM6RPHFRAK",
+                "EEFF64XHEJ",
+                "KM7HYYM64M",
+                "HEEDF4QYY7",
+                "CAYPHM3TXH",
+                "FHPNKD7XNE",
+                "KS836RM6X6",
+                "PDHDJNAQJM",
+                "XC3FFWPQAX",
+                "NS37634FRA",
+                "WKRR33MPPN",
+                "KQ6EJ467QY",
+                "RE3HHNATA7",
+                "TQMD3H6R3Y",
+                "CHRCMKKQC7",
+                "MJRT76C4TP",
+                "KW3PATJ7QM",
+                "YHADNKEFPN",
+                "FEQFACE3FN",
+                "WDKRK3JH6N",
+                "JJKCJPNNF8",
+                "XTERRFWE8A",
+                "EP88QCTCAK",
+                "WN8YHEFFRD",
+                "DDX8HYXQRX",
+                "RN3TFHAWY4",
+                "HMM378WCPJ",
+                "CXNJCWN3RP",
+                "MAJMNEXXKR",
+                "KHWCRT7Q66",
+                "KCFR8TYCK7",
+                "NE63W66HRH",
+                "YY7KRMPKWY",
+                "NF8FN4M8DD",
+                "ARDWPWTPJJ",
+                "RSHXPWTNW6C",
+                "RSHX8JMPJRN",
+                "PXPF4JRHHW",
+                "MTYF636WRH",
+                "FF4RQEQFYH",
+                "HSETF4NMF6",
+                "WTQHKPDXWC",
+                "QCAXEP36AT",
+                "PXK6HWXFDY",
+                "TQM44YTHA8",
+                "MXETEYX4JD",
+                "FE6WQ3F7FH",
+                "DXQ7HA36K6",
+                "MAMFX37F63",
+                "FKPHKY3FKQ",
+                "FJD8NFJE7E",
+                "QNX3R3A4T6",
+                "MYXQEXFPY7",
+                "DYWFCXFKCX",
+                "JMF8RH3XAW",
+                "AD83CH447F",
+                "EQ48QF8HWQ",
+                "FNNMQ44X6C",
+                "ATHWYQ4FYA"
+            ]
+        }
+    },
+    "last_account": "Raphic"
+}
