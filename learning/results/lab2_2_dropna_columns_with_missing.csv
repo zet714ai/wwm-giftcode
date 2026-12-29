@@ -1,4 +1,4 @@
-﻿PassengerId,Survived,Pclass,Name,Sex,SibSp,Parch,Ticket,Fare
+﻿Mã hành khách,Sống sót,Hạng vé,Họ tên,Giới tính,Số anh/chị/em hoặc vợ/chồng,Số cha/mẹ hoặc con,Mã vé,Giá vé
 1,0,3,"Braund, Mr. Owen Harris",male,1,0,A/5 21171,7.25
 2,1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",female,1,0,PC 17599,71.2833
 3,1,3,"Heikkinen, Miss. Laina",female,0,0,STON/O2. 3101282,7.925

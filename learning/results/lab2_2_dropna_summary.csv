@@ -1,4 +1,4 @@
-﻿method,rows_before,rows_after,rows_removed,columns_before,columns_after,columns_removed
-dropna_any_missing_row,891,183,708,12,12,0
-dropna_all_missing_row,891,891,0,12,12,0
-dropna_columns_with_missing,891,891,0,12,9,3
+﻿Phương pháp,Dòng trước,Dòng sau,Dòng bị xóa,Cột trước,Cột sau,Cột bị xóa
+dropna() - Xóa dòng có giá trị thiếu,891,183,708,12,12,0
+dropna(how='all') - Xóa dòng trống hoàn toàn,891,891,0,12,12,0
+dropna(axis=1) - Xóa cột có giá trị thiếu,891,891,0,12,9,3

@@ -1,4 +1,4 @@
-﻿column,missing_count,missing_percent
+﻿Tên cột,Số ô thiếu,Tỷ lệ thiếu (%)
 PassengerId,0,0.0
 Survived,0,0.0
 Pclass,0,0.0

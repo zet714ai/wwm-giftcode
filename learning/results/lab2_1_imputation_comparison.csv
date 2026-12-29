@@ -1,4 +1,4 @@
-﻿PassengerId,Age_original,Age_fillna_zero,Age_ffill,Age_bfill,Age_replace_minus_88,Age_interpolate_linear,Embarked_original,Embarked_fillna_unknown
+﻿Mã hành khách,Tuổi gốc,Tuổi điền 0,Tuổi điền dòng trước (ffill),Tuổi điền dòng sau (bfill),Tuổi thay NaN bằng -88,Tuổi nội suy tuyến tính,Cảng lên tàu gốc,Cảng lên tàu điền Unknown
 1,22.0,22.0,22.0,22.0,22.0,22.0,S,S
 2,38.0,38.0,38.0,38.0,38.0,38.0,C,C
 3,26.0,26.0,26.0,26.0,26.0,26.0,S,S
