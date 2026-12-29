@@ -1,0 +1,4 @@
+﻿method,rows_before,rows_after,rows_removed,columns_before,columns_after,columns_removed
+dropna_any_missing_row,891,183,708,12,12,0
+dropna_all_missing_row,891,891,0,12,12,0
+dropna_columns_with_missing,891,891,0,12,9,3
