@@ -1,7 +1,7 @@
 import math
 import re
 import tkinter as tk
-from tkinter import ttk, messagebox, scrolledtext
+from tkinter import filedialog, ttk, messagebox, scrolledtext
 import threading
 import pyautogui
 import keyboard
@@ -79,6 +79,13 @@ class WWMApp:
             fg="white",
         )
         self.btn_scrape.pack(side=tk.LEFT)
+        self.btn_export_csv = tk.Button(
+            btn_row,
+            text="📄 Xuất CSV",
+            command=self.export_scrape_csv,
+            state=tk.DISABLED,
+        )
+        self.btn_export_csv.pack(side=tk.LEFT, padx=4)
         tk.Button(btn_row, text="⚙ URL nguồn", command=self.open_url_editor).pack(side=tk.LEFT, padx=4)
         tk.Button(btn_row, text="📊 Kho code", command=self.open_pool_viewer).pack(side=tk.LEFT)
         tk.Button(
@@ -789,12 +796,35 @@ class WWMApp:
 
     def _on_scrape_done(self, success, summary):
         self.btn_scrape.config(state=tk.NORMAL, text="🌐 Quét URL")
+        self.btn_export_csv.config(state=tk.NORMAL if success else tk.DISABLED)
         self.refresh_pending_list()
         dialog = messagebox.showinfo if success else messagebox.showwarning
         dialog("Kết quả quét Web", summary)
 
+    def export_scrape_csv(self):
+        file_path = filedialog.asksaveasfilename(
+            title="Lưu báo cáo quét code",
+            defaultextension=".csv",
+            filetypes=[("Tệp CSV", "*.csv"), ("Tất cả tệp", "*.*")],
+            initialfile="wwm_code_scrape_report.csv",
+        )
+        if not file_path:
+            return
+
+        try:
+            self.scraper.export_csv(file_path)
+        except OSError as exc:
+            messagebox.showerror("Lỗi xuất CSV", f"Không thể lưu báo cáo:\n{exc}")
+            return
+
+        messagebox.showinfo(
+            "Đã xuất CSV",
+            f"Đã lưu {len(self.scraper.last_scrape_records)} dòng dữ liệu tại:\n{file_path}",
+        )
+
     def _on_scrape_error(self, error):
         self.btn_scrape.config(state=tk.NORMAL, text="🌐 Quét URL")
+        self.btn_export_csv.config(state=tk.DISABLED)
         messagebox.showerror("Lỗi quét Web", error)
 
     # --- LẤY TỌA ĐỘ ---

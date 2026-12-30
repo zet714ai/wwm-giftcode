@@ -17,6 +17,7 @@ Neu muon kiem tra hoac cai lai thu vien, xoa `.dependencies_installed` roi mo la
 
 - `wwm_database.json` tu dong duoc tao ben canh cac file Python de luu toa do, thoi gian cho, danh sach URL, kho code va lich su tung tai khoan.
 - Dung `Quản lý URL` de them/xoa cac trang HTTP/HTTPS; `Quét Code` truy cap lan luot trong luong nen, gop ma trung va luu domain nguon.
+- Sau khi quet thanh cong, bam `Xuất CSV` de luu bao cao cac ma tiềm năng kem URL/domain nguon va thoi diem thu thap. CSV dung UTF-8 BOM de mo tieng Viet trong Excel; cac ma trong bao cao van can duoc xac minh trong game.
 - URL bai viet Fandom dang `/wiki/Ten_trang` se duoc chuyen sang MediaWiki API cong khai (`/api.php?action=parse&prop=text&format=json`) tu dong. Cung co the nhap URL MediaWiki `api.php` neu URL co tham so `page=...`.
 - Cac API rieng cua website khac khong co mot chuan chung de tu dong nhan dien; hay dung URL bai viet HTML hoac can bo sung adapter rieng theo tai lieu API cua trang do.
 - Kho code co cac trang thai chung `new` (chua xac nhan), `valid` (da co lan nhap thanh cong o mot account) va `dead` (duoc nguoi dung danh dau het han). Ket qua tung account duoc luu rieng: thanh cong, that bai hoac chua xac nhan.
