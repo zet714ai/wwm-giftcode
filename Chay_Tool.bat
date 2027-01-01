@@ -19,11 +19,11 @@ set "PYTHON=python"
 
 :python_ready
 if not exist ".dependencies_installed" goto check_dependencies
-findstr /x /c:"dependencies-v2" ".dependencies_installed" >nul
+findstr /x /c:"dependencies-v3" ".dependencies_installed" >nul
 if not errorlevel 1 goto run_app
 
 :check_dependencies
-%PYTHON% -c "import pyautogui, pydirectinput, pyperclip, keyboard, requests; from PIL import ImageGrab; from bs4 import BeautifulSoup" >nul 2>nul
+%PYTHON% -c "import pyautogui, pydirectinput, pyperclip, keyboard, requests, ttkbootstrap; from PIL import ImageGrab; from bs4 import BeautifulSoup" >nul 2>nul
 if not errorlevel 1 goto dependencies_ready
 
 echo Chua cai du cac thu vien can thiet cho ung dung.
@@ -41,7 +41,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-%PYTHON% -c "import pyautogui, pydirectinput, pyperclip, keyboard, requests; from PIL import ImageGrab; from bs4 import BeautifulSoup" >nul 2>nul
+%PYTHON% -c "import pyautogui, pydirectinput, pyperclip, keyboard, requests, ttkbootstrap; from PIL import ImageGrab; from bs4 import BeautifulSoup" >nul 2>nul
 if errorlevel 1 (
     echo Cai dat xong nhung van khong the nap du cac thu vien.
     pause
@@ -49,9 +49,14 @@ if errorlevel 1 (
 )
 
 :dependencies_ready
-echo dependencies-v2> ".dependencies_installed"
+echo dependencies-v3> ".dependencies_installed"
 
 :run_app
+for /f "delims=" %%I in ('%PYTHON% -c "import os,sys; print(os.path.join(os.path.dirname(sys.executable), 'pythonw.exe'))"') do set "PYTHONW=%%I"
+if exist "%PYTHONW%" (
+    start "" "%PYTHONW%" main.py
+    exit /b 0
+)
 %PYTHON% main.py
 if errorlevel 1 (
     echo Ung dung ket thuc do co loi.

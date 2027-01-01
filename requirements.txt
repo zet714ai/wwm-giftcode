@@ -5,3 +5,4 @@ keyboard
 Pillow
 beautifulsoup4
 requests
+ttkbootstrap

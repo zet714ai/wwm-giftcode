@@ -116,6 +116,9 @@ class DataManager:
                     attempted_at = info.get("account_attempted_at", {})
                     pool[clean_code] = {
                         "status": status,
+                        "first_seen_at": DataManager._normalize_timestamp(
+                            info.get("first_seen_at")
+                        ),
                         "sources": list(
                             dict.fromkeys(
                                 source.strip()
@@ -139,6 +142,7 @@ class DataManager:
                 else:
                     pool[clean_code] = {
                         "status": "new",
+                        "first_seen_at": "",
                         "sources": [],
                         "account_results": {},
                         "account_attempted_at": {},
@@ -153,6 +157,7 @@ class DataManager:
                         clean_code,
                         {
                             "status": "new",
+                            "first_seen_at": "",
                             "sources": [],
                             "account_results": {},
                             "account_attempted_at": {},
@@ -176,6 +181,7 @@ class DataManager:
                             clean_code,
                             {
                                 "status": "new",
+                                "first_seen_at": "",
                                 "sources": [],
                                 "account_results": {},
                                 "account_attempted_at": {},
@@ -184,6 +190,16 @@ class DataManager:
                         if "Lịch sử cũ" not in info["sources"]:
                             info["sources"].append("Lịch sử cũ")
         return pool
+
+    @staticmethod
+    def _normalize_timestamp(timestamp):
+        if not isinstance(timestamp, str) or not timestamp:
+            return ""
+        try:
+            datetime.fromisoformat(timestamp)
+        except ValueError:
+            return ""
+        return timestamp
 
     def save_data(self, data=None):
         if data is not None:
@@ -274,6 +290,7 @@ class DataManager:
     # --- Quản lý kho code, nguồn và kết quả ---
     def add_codes_to_pool(self, raw_codes, source="Nhập tay"):
         added_count = 0
+        first_seen_at = datetime.now().astimezone().isoformat(timespec="seconds")
         for code in raw_codes:
             if not isinstance(code, str):
                 continue
@@ -283,6 +300,7 @@ class DataManager:
             if clean_code not in self.data["code_pool"]:
                 self.data["code_pool"][clean_code] = {
                     "status": "new",
+                    "first_seen_at": first_seen_at,
                     "sources": [source],
                     "account_results": {},
                     "account_attempted_at": {},
@@ -298,9 +316,17 @@ class DataManager:
             self.save_data()
         return added_count
 
-    def add_codes_with_sources(self, code_sources):
+    def add_codes_with_sources(self, code_sources, first_seen_at=None):
         new_count = 0
         existing_count = 0
+        if first_seen_at is None:
+            discovered_at = datetime.now().astimezone().isoformat(
+                timespec="seconds"
+            )
+        else:
+            discovered_at = self._normalize_timestamp(first_seen_at)
+            if not discovered_at:
+                raise ValueError("Thời điểm phát hiện code không hợp lệ.")
         for code, sources in code_sources.items():
             if not isinstance(code, str):
                 continue
@@ -311,6 +337,7 @@ class DataManager:
             if clean_code not in self.data["code_pool"]:
                 self.data["code_pool"][clean_code] = {
                     "status": "new",
+                    "first_seen_at": discovered_at,
                     "sources": source_list,
                     "account_results": {},
                     "account_attempted_at": {},
@@ -332,11 +359,21 @@ class DataManager:
         if account_name not in self.data["accounts"]:
             return []
         used = set(self.data["accounts"][account_name]["used_codes"])
-        return [
-            code
+        pending = [
+            (code, info)
             for code, info in self.data["code_pool"].items()
             if code not in used and info.get("status") != "dead"
         ]
+
+        def sort_key(item):
+            code, info = item
+            timestamp = info.get("first_seen_at", "")
+            if not timestamp:
+                return (1, 0, code)
+            return (0, -datetime.fromisoformat(timestamp).timestamp(), code)
+
+        pending.sort(key=sort_key)
+        return [code for code, _info in pending]
 
     def set_code_status(self, code, status):
         if status not in {"new", "valid", "dead"}:
@@ -355,10 +392,12 @@ class DataManager:
         clean_code = code.strip().upper()
         if not clean_code:
             return
+        first_seen_at = datetime.now().astimezone().isoformat(timespec="seconds")
         info = self.data["code_pool"].setdefault(
             clean_code,
             {
                 "status": "new",
+                "first_seen_at": first_seen_at,
                 "sources": ["Nhập tay"],
                 "account_results": {},
                 "account_attempted_at": {},
